@@ -1,0 +1,47 @@
+/* Animasi Atmosferik Halus CTR.LAB (menghormati prefers-reduced-motion) */
+
+@keyframes ctrFloatSlow {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(0.6deg); }
+}
+
+@keyframes ctrFloatReverse {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(8px); }
+}
+
+@keyframes ctrPulseGlow {
+    0%, 100% { opacity: 0.55; transform: scale(1); }
+    50% { opacity: 0.85; transform: scale(1.06); }
+}
+
+@keyframes ctrFadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.ctr-float {
+    animation: ctrFloatSlow 8s ease-in-out infinite;
+}
+
+.ctr-float-slow {
+    animation: ctrFloatReverse 11s ease-in-out infinite;
+}
+
+.ctr-glow {
+    animation: ctrPulseGlow 7s ease-in-out infinite;
+}
+
+.ctr-reveal {
+    animation: ctrFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ctr-float,
+    .ctr-float-slow,
+    .ctr-glow,
+    .ctr-reveal {
+        animation: none !important;
+        transition: none !important;
+    }
+}

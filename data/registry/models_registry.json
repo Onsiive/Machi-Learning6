@@ -1,0 +1,126 @@
+{
+  "models": [
+    {
+      "id": "ctr_random_forest",
+      "name": "Random Forest",
+      "model_type": "Random Forest",
+      "version": "1.0.0",
+      "artifact_path": "best_model.pkl",
+      "requires_separate_preprocessor": false,
+      "evaluation_path": "model_metadata.json",
+      "evaluation_model_key": "Random Forest",
+      "default_threshold": 0.07708391389810171,
+      "input_schema": [
+        {
+          "name": "DateTime",
+          "dtype": "category"
+        },
+        {
+          "name": "product",
+          "dtype": "category"
+        },
+        {
+          "name": "campaign_id",
+          "dtype": "category"
+        },
+        {
+          "name": "webpage_id",
+          "dtype": "category"
+        },
+        {
+          "name": "product_category_1",
+          "dtype": "category"
+        },
+        {
+          "name": "product_category_2",
+          "dtype": "category"
+        },
+        {
+          "name": "user_group_id",
+          "dtype": "category"
+        },
+        {
+          "name": "gender",
+          "dtype": "category"
+        },
+        {
+          "name": "age_level",
+          "dtype": "category"
+        },
+        {
+          "name": "user_depth",
+          "dtype": "category"
+        },
+        {
+          "name": "city_development_index",
+          "dtype": "category"
+        },
+        {
+          "name": "var_1",
+          "dtype": "category"
+        }
+      ]
+    },
+    {
+      "id": "ctr_xgboost",
+      "name": "XGBoost",
+      "model_type": "XGBoost",
+      "version": "1.0.0",
+      "artifact_path": "xgboost_model.pkl",
+      "requires_separate_preprocessor": false,
+      "evaluation_path": "model_metadata.json",
+      "evaluation_model_key": "XGBoost",
+      "default_threshold": 0.07486988604068756,
+      "input_schema": [
+        {
+          "name": "DateTime",
+          "dtype": "category"
+        },
+        {
+          "name": "product",
+          "dtype": "category"
+        },
+        {
+          "name": "campaign_id",
+          "dtype": "category"
+        },
+        {
+          "name": "webpage_id",
+          "dtype": "category"
+        },
+        {
+          "name": "product_category_1",
+          "dtype": "category"
+        },
+        {
+          "name": "product_category_2",
+          "dtype": "category"
+        },
+        {
+          "name": "user_group_id",
+          "dtype": "category"
+        },
+        {
+          "name": "gender",
+          "dtype": "category"
+        },
+        {
+          "name": "age_level",
+          "dtype": "category"
+        },
+        {
+          "name": "user_depth",
+          "dtype": "category"
+        },
+        {
+          "name": "city_development_index",
+          "dtype": "category"
+        },
+        {
+          "name": "var_1",
+          "dtype": "category"
+        }
+      ]
+    }
+  ]
+}

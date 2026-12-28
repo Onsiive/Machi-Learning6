@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Data lokal & artefak besar (sesuaikan bila diperlukan)
+data/datasets/*.csv
+data/datasets/*.parquet
+data/models/*.joblib
+data/models/*.pkl
+results/predictions/*.db
+results/predictions/*.csv
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

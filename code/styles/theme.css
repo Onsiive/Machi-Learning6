@@ -1,0 +1,20 @@
+:root {
+    --font-body: Inter, "Segoe UI", sans-serif;
+    --font-display: Sora, "Segoe UI", sans-serif;
+    --mist-aqua: #d8f0ed;
+    --pale-cyan: #c7e7e8;
+    --soft-turquoise: #91ccc7;
+    --ocean-blue: #3c7f8b;
+    --deep-ocean: #163a4a;
+    --midnight-navy: #102638;
+    --dark-charcoal: #26343b;
+    --soft-coral: #e88c88;
+    --surface-glass-strong: rgba(248, 251, 250, .88);
+    --radius-md: 14px;
+    --radius-lg: 22px;
+    --radius-xl: 32px;
+    --radius-pill: 999px;
+    --shadow-card: 0 12px 30px rgba(22, 58, 74, .10);
+    --shadow-float: 0 18px 42px rgba(22, 58, 74, .16);
+    --shadow-ethereal: 0 28px 70px rgba(16, 38, 56, .18);
+}

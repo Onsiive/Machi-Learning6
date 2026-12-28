@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Pastikan working directory selalu di root proyek CTR-LAB
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+PORT="${PORT:-8501}"
+HOST="${HOST:-0.0.0.0}"
+
+exec python -m streamlit run code/streamlit_app.py \
+    --server.port="$PORT" \
+    --server.address="$HOST" \
+    --server.headless=true \
+    --browser.gatherUsageStats=false

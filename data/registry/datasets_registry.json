@@ -1,0 +1,10 @@
+{
+  "datasets": [
+    {
+      "id": "ctr_advertising_50000",
+      "name": "CTR Advertising (50.000 baris)",
+      "file": "ctr_advertising_50000_12fitur.csv",
+      "target_column": "is_click"
+    }
+  ]
+}

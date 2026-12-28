@@ -34,10 +34,6 @@ from core.prediction_service import PredictionResult, predict_batch, predict_sin
 def _display_result(res: PredictionResult, key_suffix: str) -> None:
     render_section_heading("Hasil Inferensi", f"{res.model_name} (v{res.model_version}) — {res.prediction_type}")
 
-    if res.warnings:
-        for w in res.warnings:
-            st.warning(w)
-
     metric_items = [
         {"label": "Jumlah Baris", "value": f"{res.record_count:,}", "subtext": res.source_label},
     ]

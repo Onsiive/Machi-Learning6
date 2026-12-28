@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
+import sys
 from typing import Any
 
 import joblib
@@ -11,6 +12,7 @@ import numpy as np
 import pandas as pd
 
 from core.model_registry import ModelEntry, STATUS_AVAILABLE
+from core.paths import PROJECT_ROOT
 
 
 @dataclass
@@ -76,6 +78,10 @@ class SklearnXGBoostAdapter(BaseCTRModelAdapter):
         if self.entry.artifact_path is None or not self.entry.artifact_path.exists():
             raise FileNotFoundError("Artefak model tidak ditemukan di direktori internal.")
         if self.model is None:
+            # Artefak CTRModel menyimpan referensi ke modul ctr_model di root repo.
+            project_root = str(PROJECT_ROOT)
+            if project_root not in sys.path:
+                sys.path.insert(0, project_root)
             self.model = joblib.load(self.entry.artifact_path)
         return self.model
 
